@@ -1,0 +1,5 @@
+* commit 5a35f37fde38682b84cdf4a068c78e2b89b2d790
+  Author: bsc-com-ne-35-24 <bsc-com-ne-25-24@unima.ac.mw>
+  Date:   Fri Mar 6 14:01:59 2026 +0200
+  
+      Initial commit: add homepage HTML structure
